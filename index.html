@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ydidya Legesse | Athlete</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+
+    <nav class="top-nav">
+        <button id="theme-toggle">🌓 Theme</button>
+    </nav>
+
+    <header class="profile-header">
+        <div class="avatar">
+            <img src="https://via.placeholder.com/110" alt="YL" class="profile-img" onerror="this.style.display='none'">
+            <div class="avatar-fallback">YL</div>
+        </div>
+        <h1>Ydidya Legesse</h1>
+        <span class="tag">Karate Athlete</span>
+    </header>
+
+    <main class="content">
+        <section class="links-grid">
+            <a href="https://www.instagram.com" target="_blank" class="btn-link instagram">📸 Instagram</a>
+            <a href="https://www.tiktok.com" target="_blank" class="btn-link tiktok">🎵 TikTok</a>
+            <a href="https://www.facebook.com" target="_blank" class="btn-link facebook">👍 Facebook</a>
+            <a href="https://www.linkedin.com/in/ydidya" target="_blank" class="btn-link linkedin">💼 LinkedIn</a>
+            <a href="karate.html" class="btn-link karate">🥋 My Karate Journey</a>
+            <a href="mailto:ydidyalegesse02@gmail.com" class="btn-link mail">✉️ Contact Me</a>
+        </section>
+
+        <section class="info-card">
+            <h3>Training Schedule</h3>
+            <div class="schedule-list">
+                <div class="schedule-item">
+                    <span>Mon, Tue, Thu, Fri</span>
+                    <span class="time">19:30 — 21:00</span>
+                </div>
+                <div class="schedule-item highlighting">
+                    <span>Wednesday (Kata Only)</span>
+                    <span class="time">18:30 — 19:30</span>
+                </div>
+                <div class="schedule-item muted">
+                    <span>Weekend</span>
+                    <span>Rest Days/Karate Tournaments</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-area">
+            <h3>Send a Message</h3>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Name" required>
+                <textarea id="message" placeholder="Your message..." rows="3" required></textarea>
+                <button type="submit" class="submit-btn">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Progetto Informatica © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
